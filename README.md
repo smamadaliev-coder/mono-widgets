@@ -1,0 +1,44 @@
+# Mono Widgets
+
+Монохромные виджеты для рабочего стола Windows 11: один столбец, 8 блоков одинаковой высоты.
+
+![Виджеты](screenshot.png)
+
+## Что показывает
+
+1. Часы: Ташкент, Стамбул, Дубай, Нью-Йорк
+2. Погода на 7 дней
+3. Загрузка CPU, GPU и RAM
+4. Золото, биткоин, нефть Brent
+5. Скорость интернета и температура (видеокарта AMD и системный SSD)
+6. Диски, включая переносные
+7. Календарь на месяц
+8. Заметки, сохраняются сами
+
+## Как запустить
+
+1. Положите `Widgets.exe` в отдельную папку, например `C:\Widgets`.
+2. Запустите его.
+3. Правая кнопка мыши по столбцу: автозапуск вместе с Windows, вернуть на место, закрыть.
+
+Город меняется в файле `settings.ini`, который появится рядом с программой: `City`, `Latitude`, `Longitude`. После изменения перезапустите виджеты.
+
+## Как собрать самому
+
+Запустите `build.cmd`. Ничего устанавливать не нужно: используется компилятор, который уже есть в Windows.
+
+## Что стоит знать
+
+- Температура видеокарты работает только с AMD. Если датчик недоступен, показывается «—».
+- Обороты кулеров и температура процессора не показываются: для них нужен отдельный драйвер.
+- Погода берётся с open-meteo.com, цены с Yahoo Finance. Заметки хранятся только на вашем компьютере.
+
+---
+
+## English
+
+Monochrome desktop widgets for Windows 11 in a single column: world clocks, 7-day weather, CPU/GPU/RAM load, gold/bitcoin/oil prices, network speed and temperatures, drives, calendar, and notes. The interface is in Russian.
+
+Run `Widgets.exe`, or build it yourself with `build.cmd` (uses the C# compiler included with Windows). GPU temperature requires an AMD card.
+
+Made together with Claude.
