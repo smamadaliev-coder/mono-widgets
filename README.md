@@ -2,6 +2,8 @@
 
 Монохромные виджеты для рабочего стола Windows 11: один столбец, 8 блоков одинаковой высоты.
 
+**Этот проект мы сделали вместе: [smamadaliev-coder](https://github.com/smamadaliev-coder) — идея и дизайн, Claude (ИИ от Anthropic) — код. Пусть служит всем!**
+
 ![Виджеты](screenshot.png)
 
 ## Что показывает
@@ -18,7 +20,7 @@
 ## Как запустить
 
 1. Положите `Widgets.exe` в отдельную папку, например `C:\Widgets`.
-2. Запустите его.
+2. Запустите его. Windows может предупредить о неизвестном издателе: у программы нет платной цифровой подписи. Если сомневаетесь, посмотрите код и соберите программу сами.
 3. Правая кнопка мыши по столбцу: автозапуск вместе с Windows, вернуть на место, закрыть.
 
 Город меняется в файле `settings.ini`, который появится рядом с программой: `City`, `Latitude`, `Longitude`. После изменения перезапустите виджеты.
@@ -41,4 +43,6 @@ Monochrome desktop widgets for Windows 11 in a single column: world clocks, 7-da
 
 Run `Widgets.exe`, or build it yourself with `build.cmd` (uses the C# compiler included with Windows). GPU temperature requires an AMD card.
 
-Made together with Claude.
+**Made together: idea and design by [smamadaliev-coder](https://github.com/smamadaliev-coder), code by Claude (Anthropic's AI). May it serve everyone!**
+
+Windows may warn about an unknown publisher because the program is not code-signed. You can read the source and build it yourself.
