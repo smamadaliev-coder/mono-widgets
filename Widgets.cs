@@ -313,7 +313,7 @@ class ClockWidget : Section
         Body.Children.Add(head);
         Grid main = Widths(122, 0);
         main.Margin = new Thickness(0, 6, 0, 0);
-        Put(main, time[0] = Big(50, ""), 0);
+        Put(main, time[0] = Big(46, ""), 0);
         StackPanel list = new StackPanel();
         for (int i = 1; i < 4; i++)
         {
