@@ -1070,7 +1070,7 @@ static class App
         Application app = new Application { ShutdownMode = ShutdownMode.OnExplicitShutdown };
         app.SessionEnding += delegate { closing = true; if (notes != null) notes.Store(); };
         block = new BlockWindow(new ClockWidget(), new WeatherWidget(), new LoadWidget(), new MarketWidget(),
-            new PairWidget(new NetWidget(), new HeatWidget()), new DiskWidget(), new CalendarWidget(), notes = new NotesWidget());
+            new PairWidget(new NetWidget(), new HeatWidget()), new PairWidget(new SoundWidget(), new RadioWidget()), new DiskWidget(), new CalendarWidget(), notes = new NotesWidget());
         block.Show();
         if (mode == "--shot")
         {

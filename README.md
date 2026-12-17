@@ -1,6 +1,6 @@
 # Mono Widgets
 
-Монохромные виджеты для рабочего стола Windows 11: один столбец, 8 блоков одинаковой высоты.
+Монохромные виджеты для рабочего стола Windows 11: один столбец, 9 блоков одинаковой высоты.
 
 **Этот проект мы сделали вместе: [smamadaliev-coder](https://github.com/smamadaliev-coder) — идея и дизайн, Claude (ИИ от Anthropic) — код. Пусть служит всем!**
 
@@ -13,9 +13,10 @@
 3. Загрузка CPU, GPU и RAM
 4. Золото, биткоин, нефть Brent
 5. Скорость интернета и температура (видеокарта AMD и системный SSD)
-6. Диски, включая переносные
-7. Календарь на месяц
-8. Заметки, сохраняются сами
+6. Звук, Wi-Fi и Bluetooth: громкость меняется полоской или колёсиком мыши, значок динамика выключает звук, Wi-Fi и Bluetooth включаются переключателями
+7. Диски, включая переносные
+8. Календарь на месяц
+9. Заметки, сохраняются сами
 
 ## Как запустить
 
@@ -39,7 +40,7 @@
 
 ## English
 
-Monochrome desktop widgets for Windows 11 in a single column: world clocks, 7-day weather, CPU/GPU/RAM load, gold/bitcoin/oil prices, network speed and temperatures, drives, calendar, and notes. The interface is in Russian.
+Monochrome desktop widgets for Windows 11 in a single column: world clocks, 7-day weather, CPU/GPU/RAM load, gold/bitcoin/oil prices, network speed and temperatures, sound volume with Wi-Fi and Bluetooth switches, drives, calendar, and notes. The interface is in Russian.
 
 Run `Widgets.exe`, or build it yourself with `build.cmd` (uses the C# compiler included with Windows). GPU temperature requires an AMD card.
 
